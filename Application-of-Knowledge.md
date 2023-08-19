@@ -10,7 +10,7 @@ load_limits = False
 load = 75
 dead_ports = {12, 8, 15, 25}
 ports_in_use = {18, 14, 6, 7, 20}
-allowed_ports = {2, 3, 4, , 5, 6, 7, 8, 9, 10, 12, 14, 16, 18, 20, 22}
+allowed_ports = {2, 3, 4, 5, 6, 7, 8, 9, 10, 12, 14, 16, 18, 20, 22}
 
 def is_active(x):
     """Predictate returning True if x is even."""
