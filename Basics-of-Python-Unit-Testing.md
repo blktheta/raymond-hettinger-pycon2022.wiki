@@ -47,5 +47,5 @@ class ListTests(SeqTests):
 If you're going to be in the testing business meet your new best friends:
 - **pytest** is vastly superior tool the standard library's **unittest** module. The only advantage of the latter is that it is part of the standard library.
 - **coverage** is essential for knowing what parts of your code haven't been tested. Beware, the urge to increase coverage just for the sake of having a bigger number. Generally, that is a waste of time that could be spent improving code quality in other ways (code review, documentation, user testing, etc.).
--**hypothesis** is especially helpful in getting you to think in terms of specifications, invariants, and contracts. Beware, this tool is also a means and not an end.
+- **hypothesis** is especially helpful in getting you to think in terms of specifications, invariants, and contracts. Beware, this tool is also a means and not an end.
 - **pyflakes** is one of the least noisy, high-payoff linters. Generally, everything it reports is something you care about.
